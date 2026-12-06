@@ -2,7 +2,7 @@
 
 ## I build tools for speech and data
 
-I’m a data scientist based in Kerala, India. My projects turn raw audio into datasets people can review and turn everyday questions about spreadsheets into queries and charts.
+I’m a data scientist based in Kerala, India. I build speech review and annotation tools and explore how local language models can help people work with tabular data.
 
 [LinkedIn](https://www.linkedin.com/in/g-sabarinath02) &nbsp;·&nbsp; [Email](mailto:gsabarinath02@gmail.com) &nbsp;·&nbsp; [Browse repositories](https://github.com/gsabarinath02?tab=repositories)
 
@@ -17,7 +17,7 @@ I’m a data scientist based in Kerala, India. My projects turn raw audio into d
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/gsabarinath02/ask-your-data-ai">Ask Your Data AI ↗</a></strong>
-      <p>Ask questions about uploaded datasets and generate SQL queries and charts with a local language model.</p>
+      <p>An architecture plan for asking questions about tabular data and generating SQL queries and charts with local models.</p>
       <sub>Python · Ollama · Plotly</sub>
     </td>
   </tr>
